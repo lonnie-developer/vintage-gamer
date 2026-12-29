@@ -12,4 +12,8 @@
     f.referrerPolicy = 'strict-origin-when-cross-origin';
     a.append(f);
   });
+  // One more view for this page. Nothing about the visitor is sent, automated browsers are left out, and a failure changes nothing.
+  const count = document.currentScript?.dataset.count;
+  if (count && location.hostname.endsWith('.github.io') && !navigator.webdriver)
+    fetch(count, { mode: 'no-cors', credentials: 'omit', referrerPolicy: 'no-referrer', keepalive: true }).catch(() => {});
 }
