@@ -7,6 +7,10 @@
 .one-on-one-dr-j-vs-larry-bird{--field:#7c1521;--stripe:#22a05a;--under:#1c070b;--link:#99192a;--tint:#fbf0f1}
 .basketball-sam-and-ed{--field:#ad430b;--stripe:#6db1f2;--under:#2a1104;--link:#a03d08;--tint:#fdf3ec}
 .jumpman-junior{--field:#5c1186;--stripe:#39c927;--under:#0d0713;--link:#6d179c;--tint:#f5eefa}
+.adventure{--field:#7a6a00;--stripe:#e2c800;--under:#1c1a04;--link:#6b5c00;--tint:#faf7e4}
+.raiders-of-the-lost-ark{--field:#8a3d0c;--stripe:#f2a01e;--under:#210e04;--link:#93400b;--tint:#fcf3ea}
+.type-in-programs{--field:#1d4fa3;--stripe:#7fb0f5;--under:#0b1c3d;--link:#1d4fa3;--tint:#edf3fc}
+.computer-magazines{--field:#2c4a5e;--stripe:#e0533a;--under:#0f1b23;--link:#2a5570;--tint:#eef3f6}
 .atari-2600{--field:#4a2412;--stripe:#c8402a;--under:#160c07;--link:#a0301d;--tint:#f8f0ea}
 .commodore-64{--field:#3b33a0;--stripe:#8d85ea;--under:#1b1750;--link:#3b33a0;--tint:#efeefb}
 *{box-sizing:border-box;min-width:0}
@@ -58,6 +62,10 @@ figure img{border-radius:4px}
 .play::after{content:"";position:absolute;right:8px;bottom:8px;width:58px;height:40px;border-radius:9px;background:#d80f0f url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 66 46'%3E%3Cpath d='M26 12l20 11-20 11z' fill='%23fff'/%3E%3C/svg%3E") center/cover}
 .play:hover::after{background-color:#ff1f1f}
 .play iframe{position:absolute;inset:0;width:100%;height:100%;border:0;z-index:2}
+.btn.solid{background:var(--field);color:#fff!important}.btn.solid:hover{background:var(--link)}
+.arcade{position:relative;display:block;background:#0b0a14;border-radius:8px;overflow:hidden}.arcade img{display:block;width:100%}
+.arcade span{position:absolute;left:50%;bottom:7%;transform:translateX(-50%);background:var(--stripe);color:#1c1a17;font:400 26px/1 Anton,Impact,sans-serif;padding:15px 28px;border-radius:6px;white-space:nowrap}.arcade:hover span{background:#fff}
+iframe.arcade{width:100%;border:0;height:640px}.under{margin-top:12px}
 .vid b{display:block;line-height:1.35;margin-top:10px}.vid span{font-size:15px;color:var(--soft)}
 .vid b a{text-decoration:none;color:var(--ink)}.vid b a:hover{text-decoration:underline}
 .games{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,320px),1fr));gap:30px}
@@ -92,3 +100,4 @@ blockquote cite{display:block;font-size:15px;font-style:normal;color:var(--soft)
 .game.jumpman-junior img{background:#46ebb7}.game.commodore-64 img,.game.atari-2600 img{object-fit:cover}
 @media(max-width:480px){.top nav{gap:0 16px}.top a{font-size:16.5px}}
 .games>:only-child{max-width:560px}
+pre{background:#1d4fa3;color:#e8f0ff;padding:18px 20px;overflow-x:auto;font:15px/1.55 ui-monospace,Menlo,Consolas,monospace;margin:0 0 22px}

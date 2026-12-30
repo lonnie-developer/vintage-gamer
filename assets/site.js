@@ -12,6 +12,15 @@
     f.referrerPolicy = 'strict-origin-when-cross-origin';
     a.append(f);
   });
+  // Our own games: play on the page with a keyboard. Phones and tablets follow the link to a page of its own, where touch controls have room.
+  document.querySelector('a.arcade')?.addEventListener('click', e => {
+    if (e.metaKey || e.ctrlKey || e.shiftKey || !matchMedia('(hover:hover) and (pointer:fine) and (min-width:700px)').matches) return;
+    e.preventDefault();
+    const a = e.currentTarget, f = document.createElement('iframe');
+    f.className = 'arcade'; f.src = a.href; f.title = a.dataset.title; f.allow = 'autoplay; fullscreen; gamepad';
+    f.onload = () => { f.focus(); f.contentWindow.focus(); f.scrollIntoView({ block: 'center' }); };
+    a.replaceWith(f);
+  });
   // One more view for this page. Nothing about the visitor is sent, automated browsers are left out, and a failure changes nothing.
   const count = document.currentScript?.dataset.count;
   if (count && location.hostname.endsWith('.github.io') && !navigator.webdriver)
