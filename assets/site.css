@@ -3,6 +3,7 @@
 :root{color-scheme:light;--ink:#1c1a17;--soft:#57524a;--rule:#d9d4c9;--wood:#3a1f12;--peg:#d9a35c;--screen:#7df0ae;--field:#3a1f12;--fieldink:#fff;--stripe:#d9a35c;--under:#1d0f08;--link:#0a5a3a;--tint:#f5f1e8}
 .pitfall{--field:#2a5212;--stripe:#b7b128;--under:#0b0b08;--link:#2a5a10;--tint:#f3f5e4}
 .berzerk{--field:#08080c;--stripe:#4a50d8;--under:#16173a;--link:#3338b5;--tint:#eeeffc}
+.token-roll{--field:#2b1a6e;--stripe:#ffd23f;--under:#120a33;--link:#4326a8;--tint:#f3f0fc}
 .dragster{--field:#4a1f9c;--stripe:#f2b01e;--under:#150a2e;--link:#5a27b8;--tint:#f3effb}
 .one-on-one-dr-j-vs-larry-bird{--field:#7c1521;--stripe:#22a05a;--under:#1c070b;--link:#99192a;--tint:#fbf0f1}
 .basketball-sam-and-ed{--field:#ad430b;--stripe:#6db1f2;--under:#2a1104;--link:#a03d08;--tint:#fdf3ec}

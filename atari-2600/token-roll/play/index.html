@@ -1,0 +1,16 @@
+<!DOCTYPE html>
+<html lang="en"><head><meta charset="utf-8"><title>Play Token Roll, a free Atari 2600 game</title>
+<meta name="robots" content="noindex"><meta name="viewport" content="width=device-width,initial-scale=1">
+<link rel="icon" href="/vintage-gamer/favicon.png" type="image/png">
+<style>body{margin:0;background:#0b0a14;color:#eee;font:17px/1.5 sans-serif;text-align:center}#javatari{margin:0 auto}p{max-width:640px;margin:12px auto;padding:0 12px}a{color:#ffd34d}.framed p{display:none}</style></head>
+<body><script>if(self!==top)document.body.className='framed'</script>
+<div id="javatari"><div id="javatari-screen"></div></div>
+<p><b>Arrow keys</b> steer, up is faster, down is slower. <b>Space</b> hops and starts the game.</p>
+<p><a href="../">Back to Token Roll: how to play, tips and the free download</a></p>
+<p>Played with the free <a href="https://github.com/ppeccin/javatari.js">Javatari</a> emulator (<a href="JAVATARI-LICENSE.txt">license</a>).</p>
+<script src="javatari.js"></script>
+<script>Javatari.CARTRIDGE_URL="token-roll.bin";Javatari.CARTRIDGE_CHANGE_DISABLED=true;Javatari.SCREEN_FULLSCREEN_MODE=0;
+// keep the keys going to the game, also when it runs inside the article
+const keys=()=>{if(document.activeElement===document.body||!document.activeElement)Javatari.room?.screen?.focus()};
+addEventListener('focus',keys);addEventListener('keydown',keys,true);setTimeout(keys,600);setTimeout(keys,1800);</script>
+</body></html>
