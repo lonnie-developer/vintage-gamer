@@ -27,6 +27,10 @@
 .rhero{--field:#14141a;--stripe:#2a50c8;--under:#3a0f0f;--link:#2448b4;--tint:#f1f4fc}
 .missile-command{--field:#0a0a0e;--stripe:#c02828;--under:#22226a;--link:#a82020;--tint:#fbf3f1}
 .combat{--field:#7a2408;--stripe:#d8a840;--under:#3f1204;--link:#96300c;--tint:#fbf4ee}
+.atari-8-bit{--field:#5a3a1c;--stripe:#e8a020;--under:#23150a;--link:#8a4a10;--tint:#faf4ea}
+.hardware{--field:#3a4048;--stripe:#e0a030;--under:#16191d;--link:#7a4a08;--tint:#f3f4f5}
+.donkey-kong-atari-400-800{--field:#14101c;--stripe:#d8482c;--under:#3a2a86;--link:#a8321a;--tint:#f8f2f0}
+.consoles-that-became-computers{--field:#3a4048;--stripe:#e0a030;--under:#16191d;--link:#7a4a08;--tint:#f3f4f5}
 .river-raid{--field:#2a2eab;--stripe:#6b9e3f;--under:#0f1040;--link:#2a2eab;--tint:#eff1fc}
 .yars-revenge{--field:#a8330f;--stripe:#a77bf0;--under:#120a12;--link:#a02f0d;--tint:#fcf1ed}
 .football-games{--field:#1c5c1f;--stripe:#e8e2cf;--under:#0a200b;--link:#1c5c1f;--tint:#eff6ee}
@@ -120,7 +124,7 @@ blockquote cite{display:block;font-size:15px;font-style:normal;color:var(--soft)
 @media(max-width:560px){body{font-size:18px}.grid button{font-size:0}.look p{min-height:6.5em}table{font-size:15px}
 .stack thead{display:none}.stack tr{display:block;padding:10px 0;border-bottom:1px solid var(--rule)}.stack td{display:block;border:0;padding:2px 0;text-align:left!important}.stack td:first-child{font-weight:700}.stack td[data-l]::before{content:attr(data-l) ": ";color:var(--soft)}}
 @media print{.top,.jump,.foot,.play::after{display:none}}
-.game.jumpman-junior img{background:#46ebb7}.game.commodore-64 img,.game.atari-2600 img{object-fit:cover}
+.game.jumpman-junior img{background:#46ebb7}.game.atari-8-bit img,.game.commodore-64 img,.game.atari-2600 img{object-fit:cover}
 @media(max-width:480px){.top nav{gap:0 16px}.top a{font-size:16.5px}}
 .games>:only-child{max-width:560px}
 pre{background:#1d4fa3;color:#e8f0ff;padding:18px 20px;overflow-x:auto;font:15px/1.55 ui-monospace,Menlo,Consolas,monospace;margin:0 0 22px}
